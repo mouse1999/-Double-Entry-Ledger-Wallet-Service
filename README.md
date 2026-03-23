@@ -1,6 +1,6 @@
-# Fintech Ledger — Java / Spring Boot
+# Fintech Ledger
 
-A production-ready **double-entry bookkeeping engine** and **multi-currency wallet system** for fintech applications.
+A production-ready **double-entry book-keeping engine** and **multi-currency wallet system** for fintech applications.
 
 Built on **Spring Boot 3.2** · **JPA / Hibernate** · **H2** (dev) · **PostgreSQL** (prod) · **Java 21**
 

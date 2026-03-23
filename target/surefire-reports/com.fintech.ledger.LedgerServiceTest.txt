@@ -1,0 +1,39 @@
+-------------------------------------------------------------------------------
+Test set: com.fintech.ledger.LedgerServiceTest
+-------------------------------------------------------------------------------
+Tests run: 34, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 19.18 s <<< FAILURE! -- in com.fintech.ledger.LedgerServiceTest
+com.fintech.ledger.LedgerServiceTest.reversalNetsToZero -- Time elapsed: 0.103 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+Expecting value to be true but was false
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.fintech.ledger.LedgerServiceTest.reversalNetsToZero(LedgerServiceTest.java:374)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.fintech.ledger.LedgerServiceTest.trialBalanceBalancedAfterReversal -- Time elapsed: 0.156 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 6000.00
+ but was: 3000.00
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.fintech.ledger.LedgerServiceTest.trialBalanceBalancedAfterReversal(LedgerServiceTest.java:485)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.fintech.ledger.LedgerServiceTest.transferDebitsAndCredits -- Time elapsed: 0.105 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 3500.00
+ but was: 6500.00
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.fintech.ledger.LedgerServiceTest.transferDebitsAndCredits(LedgerServiceTest.java:504)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
